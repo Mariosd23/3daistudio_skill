@@ -8,7 +8,7 @@ version = "1.0.1"
 description = "MCP server for 3D AI Studio — generate 3D models from text or images using Hunyuan and TRELLIS"
 readme = "README.md"
 license = { text = "MIT" }
-authors = [{ name = "Marios Ntinoulis" }]
+authors = [{ name = "Mariosd23" }]
 homepage = "https://www.3daistudio.com"
 keywords = ["mcp", "3d", "ai", "image-to-3d", "text-to-3d", "hunyuan", "trellis", "3d-printing"]
 classifiers = [

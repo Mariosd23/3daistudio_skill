@@ -2,7 +2,7 @@
 name: 3daistudio
 description: Convert images and text prompts to 3D models (.glb) using the 3D AI Studio API. Supports TRELLIS.2, Hunyuan Rapid, and Hunyuan Pro models.
 homepage: https://www.3daistudio.com
-owner: Marios Ntinoulis
+owner: Mariosd23
 repository: https://github.com/Mariosd23/3daistudio_skill
 credentials:
   primary: THREE_D_AI_STUDIO_API_KEY

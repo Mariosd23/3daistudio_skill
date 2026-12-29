@@ -251,4 +251,4 @@ You can also open `.glb` files directly in Blender (File → Import → glTF 2.0
 
 ---
 
-*Skill by Marios Ntinoulis | API by 3D AI Studio (https://www.3daistudio.com)*
+*Maintained by Mariosd23 | API by 3D AI Studio (https://www.3daistudio.com)*

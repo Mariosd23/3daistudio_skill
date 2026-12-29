@@ -2,10 +2,6 @@
 
 A skill for converting images and text prompts to 3D models using the 3D AI Studio API.
 
-## Owner
-
-Marios Ntinoulis (Marios Ntinoulis)
-
 ## Homepage
 
 https://www.3daistudio.com
